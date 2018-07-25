@@ -37,7 +37,7 @@ java -jar roomboo-api/build/libs/roomboo-api-${version}.jar
 Después para poder invocar a la API necesitaremos obtener un token de acceso. Para ello realizaremos una petición POST con autenticación básica al endpoint _/auth_ de nuestra aplicación:
 
 ----
-curl -X POST -v -u admin:admin http://localhost:8080/auth
+curl -X POST -v -u demo:demo http://localhost:8080/auth
 ----
 
 La respuesta devolverá la cabecera de autenticación:
