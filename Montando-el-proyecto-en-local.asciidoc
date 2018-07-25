@@ -66,5 +66,4 @@ spring:
   profiles:
     #active: local
     active: local-unsecured
-  application:
 ----
