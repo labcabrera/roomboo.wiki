@@ -60,26 +60,24 @@ Tendremos que copiar nuestro token de autenticación en la opción de _Authorize
 
 === Deshabilitando la seguridad
 
-Podemos activar el profile _local-unsecured_ para deshabilitar la seguridad de nuestra aplicación. Para ello simplemente tendremos que cambiar el siguiente valor en el fichero _application.yml_:
+Podemos activar el profile _unsecured_ para deshabilitar la seguridad de nuestra aplicación. Para ello simplemente tendremos que cambiar el siguiente valor en el fichero _application.yml_:
 
 [source,yml]
 ----
 spring:
   profiles:
-    #active: local
-    active: local-unsecured
+    active: local,unsecured
 ----
 
 === Carga inicial de datos
 
 La aplicación carga automáticamente unos datos de prueba a partir de ficheros JSON dentro de _src/main/resources/bootstrap_
 
-Podemos forzar a que borre todos los datos existentes en cada reinicio para que cargue el juego de pruebas a través de la propiedad:
+Podemos forzar a que borre todos los datos existentes en cada reinicio para que cargue el juego de pruebas activando el profile _force-initialization_:
 
 [source,yml]
 ----
-app:
-  env:
-    initialization:
-      force: true
+spring:
+  profiles:
+    active: local,unsecured,force-initialization
 ----
