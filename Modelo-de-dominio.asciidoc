@@ -1,0 +1,11 @@
+El modelo es muy sencillo y se basa en las siguientes entidades:
+
+[options="headers"
+|===
+|Company       | Empresa
+|Building      | Edificio que aloja las salas de reunión asociado a una empresa.
+|Room          | Sala de reunión asociada a un edificio.
+|ReserveOwner  | Persona que realiza una reserva.
+|Reserve       | Información reserva de una determinada sala.
+|ApiUser       | Usuario de la API (no serán nominales de los usuarios de la aplicación).
+|===
