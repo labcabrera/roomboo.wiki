@@ -1,6 +1,6 @@
 El modelo es muy sencillo y se basa en las siguientes entidades:
 
-[options="headers"
+[options="headers"]
 |===
 |Company       | Empresa
 |Building      | Edificio que aloja las salas de reunión asociado a una empresa.
