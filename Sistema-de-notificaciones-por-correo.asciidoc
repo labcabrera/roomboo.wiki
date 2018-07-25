@@ -13,7 +13,7 @@ app:
   env:
     mail:
       enabled: true
----
+----
 
 Las propiedades de envío que tenemos son:
 
@@ -29,5 +29,4 @@ app:
         port: 587
         debug: true
 
----
 ----
