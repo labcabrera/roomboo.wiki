@@ -1,0 +1,24 @@
+La aplicación consiste en 4 módulos:
+
+== roomboo-domain
+
+Módulo que define el modelo de dominio de la aplicación e incluye los repositorios de mongo utilizados.
+
+== roomboo-core
+
+Conjunto de servicios de la aplicación:
+
+* Logica de negocio
+* Servicios de validación
+* Servicios de notificaciones
+* Etc.
+
+== roomboo-jwt
+
+Módulo de seguridad basado en JWT. Dicho módulo puede ser desactivado para exponer la API sin seguridad.
+
+== roomboo-api
+
+Contiene los controladores de la API REST.
+
+También incluye los componentes que realizan la carga inicial de datos de la aplicación.
