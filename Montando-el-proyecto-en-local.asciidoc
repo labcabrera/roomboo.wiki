@@ -9,6 +9,8 @@
 En primer lugar deberemos arrancar el contenedor de Docker de MongoDB. Esto podemos hacerlo utilizando:
 
 ----
+docker pull mongo
+
 docker run --name mongo-roomboo -d -p 27017:27017 mongo mongod
 ----
 
