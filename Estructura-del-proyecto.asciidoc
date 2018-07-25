@@ -1,4 +1,4 @@
-La aplicación consiste en 4 módulos:
+La aplicación está formada por los siguientes módulos:
 
 == roomboo-domain
 
@@ -16,6 +16,10 @@ Conjunto de servicios de la aplicación:
 == roomboo-jwt
 
 Módulo de seguridad basado en JWT. Dicho módulo puede ser desactivado para exponer la API sin seguridad.
+
+== roomboo-mail
+
+Integración de confirmación de solicitudes por correo.
 
 == roomboo-api
 
