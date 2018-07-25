@@ -35,19 +35,6 @@ Después para poder invocar a la API necesitaremos obtener un token de acceso. P
 
 ----
 curl -X POST -v -u admin:admin http://localhost:8080/auth
-
-< Authorization: Bearer eyJhbGciOiJIUzUxMiJ9.eyJpYXQiOjE1MzI1MDk4NjEsImV4cCI6MTUzMjUyMDY2MSwiaXNzIjoicm9vbWJvbyIsInN1YiI6ImFkbWluIiwiYXBwUm9sZXMiOlsiQURNSU4iXX0.7Wok8wSloTkDxR-loFax7pyiwwFd7qlJzL6V7HFGKmOPyJBe127qD7NTv9ttyFCWleSUHSvqhvZqka9oFi1fxQ
-< X-Content-Type-Options: nosniff
-< X-XSS-Protection: 1; mode=block
-< Cache-Control: no-cache, no-store, max-age=0, must-revalidate
-< Pragma: no-cache
-< Expires: 0
-< X-Frame-Options: DENY
-< Content-Length: 0
-< Date: Wed, 25 Jul 2018 09:11:01 GMT
-< 
-* Curl_http_done: called premature == 0
-* Connection #1 to host localhost left intact
 ----
 
 La respuesta devolverá la cabecera de autenticación:
