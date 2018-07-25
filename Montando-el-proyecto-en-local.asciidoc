@@ -1,7 +1,8 @@
 == Prerequisitos
 
-JDK 8+
-Docker
+* JDK 8+
+* Docker
+* Gradle
 
 == Ejecutando la aplicación
 
