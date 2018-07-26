@@ -19,7 +19,7 @@ Módulo de seguridad basado en JWT. Dicho módulo puede ser desactivado para exp
 
 == roomboo-mail
 
-Integración de confirmación de solicitudes por correo.
+Módulo responsable de la confirmación de solicitudes por correo.
 
 == roomboo-api
 
