@@ -1,8 +1,10 @@
 Para activar el sistema hay que definir las siguientes propiedades de entorno:
 
 ----
-ENV_MAIL_USERNAME
-ENV_MAIL_PASSWORD
+ENV_SMTP_USERNAME
+ENV_SMTP_PASSWORD
+ENV_SMTP_HOST
+ENV_SMTP_PORT
 ----
 
 El módulo se puede activar y desactivar a través de la siguiente variable de configuración:
@@ -23,10 +25,10 @@ app:
   env:
     mail:
       smtp:
-        username: ${ENV_MAIL_USERNAME:undefined}
-        password: ${ENV_MAIL_PASSWORD:undefined}
-        host: smtp.gmail.com
-        port: 587
-        debug: true
+        username: ${ENV_SMTP_USERNAME:undefined}
+        password: ${ENV_SMTP_PASSWORD:undefined}
+        host: ${ENV_SMTP_HOST:smtp.gmail.com}
+        port: ${ENV_SMTP_PORT:587}
+        debug: false
 
 ----
