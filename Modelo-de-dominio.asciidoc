@@ -2,9 +2,9 @@ El modelo es muy sencillo y se basa en las siguientes entidades:
 
 [options="headers"]
 |===
-|ApiUser       | Usuario de la API. Estos usuarios se utilizan para integrar la seguridad de la aplicación y no deben ser confundidos con los usuarios de la aplicación (AppUser)
+|ApiUser       | Usuario de la API. Estos usuarios se utilizan para integrar la seguridad de la aplicación y no deben ser confundidos con los usuarios de la aplicación (AppUser).
 |AppUser       | Usuario de la aplicación.
-|Company       | Empresa
+|Company       | Empresa propietaria de las salas de reunión.
 |RoomGroup     | Agrupación de salas asociadas a una empresa (por ejemplo por plantas o edificios).
 |Room          | Sala de reunión asociada a un edificio.
 |Reserve       | Información reserva de una determinada sala.
