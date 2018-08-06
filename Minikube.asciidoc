@@ -1,6 +1,6 @@
 == Requisitos
 
-* https://github.com/kubernetes/minikube
+* https://github.com/kubernetes/minikube[Minikube]
 * VirtualBox (https://linuxconfig.org/how-to-install-virtualbox-on-debian-linux)
 * kubectl
 * Virtualización del sistema habilitado en la BIOS
@@ -8,9 +8,8 @@
 == Arrancando el cluster
 
 ----
-/usr/local/bin/minikube start
+minikube start
 ----
 
-(Comprobar el tipo de ssoo, por defecto tiene un Ubuntu de 32b y requiere 64b)
-
+Una vez arrancado el cluster podremos abrir el dashboard ejecutando `minikube dashboard`.
 
