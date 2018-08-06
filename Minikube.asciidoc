@@ -3,6 +3,7 @@
 * https://github.com/kubernetes/minikube
 * VirtualBox (https://linuxconfig.org/how-to-install-virtualbox-on-debian-linux)
 * kubectl
+* Virtualización del sistema habilitado en la BIOS
 
 == Arrancando el cluster
 
