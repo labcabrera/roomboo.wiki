@@ -11,5 +11,6 @@
 /usr/local/bin/minikube start
 ----
 
+(Comprobar el tipo de ssoo, por defecto tiene un ubuntu de 32b)
 
 
