@@ -6,13 +6,14 @@
 
 == Ejecutando la aplicación
 
-En primer lugar deberemos arrancar el contenedor de Docker de MongoDB. Esto podemos hacerlo utilizando:
+En primer lugar arrancaremos las imágenes docker tanto de Mongo como de RabbitMQ. Esto podemos hacerlo utilizando:
 
 ----
 docker pull mongo
 
-docker run --name mongo-roomboo -d -p 27017:27017 mongo mongod
-----
+docker run --name roomboo-mongo -d -p 27017:27017 mongo mongod
+
+docker run -d --hostname roombo-rabbitmq --name roombo-rabbitmq rabbitmq:3-management
 
 Una vez arrancado el contenedor podremos acceder al cliente ejecutando:
 
