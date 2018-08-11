@@ -10,7 +10,7 @@ En primer lugar arrancaremos las imágenes docker tanto de Mongo como de RabbitM
 
 ----
 docker run --name roomboo-mongo -d -p 27017:27017 mongo mongod
-docker run -d --hostname roombo-rabbitmq --name roombo-rabbitmq rabbitmq:3-management
+docker run -d --hostname roombo-rabbitmq --name roomboo-rabbitmq rabbitmq:3-management
 ----
 
 Una vez arrancado el contenedor podremos acceder al cliente ejecutando:
